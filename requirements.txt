@@ -1,0 +1,39 @@
+# ============================================================================
+# Chroma RAG Mastery — Dependencies
+# ============================================================================
+
+# Core LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.3.0
+langchain-chroma>=0.2.0
+
+# Vector DB
+chromadb>=0.5.0
+
+# LLM + Embeddings
+openai>=1.50.0
+tiktoken>=0.7.0
+sentence-transformers>=3.0.0
+
+# Retrieval Helpers
+rank-bm25>=0.2.2
+
+# Evaluation
+ragas>=0.2.0
+
+# Document Loading
+unstructured>=0.15.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Reranking (optional)
+cohere>=5.0.0
+
+# Web Search (for Corrective RAG)
+tavily-python>=0.5.0
+
+# LangGraph (for Agentic RAG)
+langgraph>=0.2.0
